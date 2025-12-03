@@ -33,47 +33,55 @@ class DefaultFirebaseOptions {
   }
 
   // TODO: Replace with your actual Firebase configuration
-  // Run: flutterfire configure
+
   static const FirebaseOptions web = FirebaseOptions(
-    apiKey: 'YOUR_API_KEY',
-    appId: 'YOUR_APP_ID',
-    messagingSenderId: 'YOUR_MESSAGING_SENDER_ID',
-    projectId: 'YOUR_PROJECT_ID',
-    authDomain: 'YOUR_AUTH_DOMAIN',
-    storageBucket: 'YOUR_STORAGE_BUCKET',
+    apiKey: 'AIzaSyACTUsVfGgxSlktqahxkq309_2uY25p4mM',
+    appId: '1:336461682530:web:d129ef688fef432c31fe3b',
+    messagingSenderId: '336461682530',
+    projectId: 'amra-1f6a9',
+    authDomain: 'amra-1f6a9.firebaseapp.com',
+    storageBucket: 'amra-1f6a9.firebasestorage.app',
+    measurementId: 'G-QMC9MR9QP1',
   );
 
+  // Run: flutterfire configure
+
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'YOUR_API_KEY',
-    appId: 'YOUR_APP_ID',
-    messagingSenderId: 'YOUR_MESSAGING_SENDER_ID',
-    projectId: 'YOUR_PROJECT_ID',
-    storageBucket: 'YOUR_STORAGE_BUCKET',
+    apiKey: 'AIzaSyBmJcA6wneVth2AZpFg18YJ7-SzmJR6eM8',
+    appId: '1:336461682530:android:0f08f54b17e7c12a31fe3b',
+    messagingSenderId: '336461682530',
+    projectId: 'amra-1f6a9',
+    storageBucket: 'amra-1f6a9.firebasestorage.app',
   );
 
   static const FirebaseOptions ios = FirebaseOptions(
-    apiKey: 'YOUR_API_KEY',
-    appId: 'YOUR_APP_ID',
-    messagingSenderId: 'YOUR_MESSAGING_SENDER_ID',
-    projectId: 'YOUR_PROJECT_ID',
-    storageBucket: 'YOUR_STORAGE_BUCKET',
-    iosBundleId: 'com.mindspark.app',
+    apiKey: 'AIzaSyB1lWh8rD0nnRDz1xvXN94a8zZ_dGPLj8g',
+    appId: '1:336461682530:ios:c6d9fb732459f33a31fe3b',
+    messagingSenderId: '336461682530',
+    projectId: 'amra-1f6a9',
+    storageBucket: 'amra-1f6a9.firebasestorage.app',
+    iosClientId: '336461682530-ni7b777ik8gk1b0le2h2vvbea0gl3v7p.apps.googleusercontent.com',
+    iosBundleId: 'com.example.mindspark',
   );
 
   static const FirebaseOptions macos = FirebaseOptions(
-    apiKey: 'YOUR_API_KEY',
-    appId: 'YOUR_APP_ID',
-    messagingSenderId: 'YOUR_MESSAGING_SENDER_ID',
-    projectId: 'YOUR_PROJECT_ID',
-    storageBucket: 'YOUR_STORAGE_BUCKET',
-    iosBundleId: 'com.mindspark.app',
+    apiKey: 'AIzaSyB1lWh8rD0nnRDz1xvXN94a8zZ_dGPLj8g',
+    appId: '1:336461682530:ios:c6d9fb732459f33a31fe3b',
+    messagingSenderId: '336461682530',
+    projectId: 'amra-1f6a9',
+    storageBucket: 'amra-1f6a9.firebasestorage.app',
+    iosClientId: '336461682530-ni7b777ik8gk1b0le2h2vvbea0gl3v7p.apps.googleusercontent.com',
+    iosBundleId: 'com.example.mindspark',
   );
 
   static const FirebaseOptions windows = FirebaseOptions(
-    apiKey: 'YOUR_API_KEY',
-    appId: 'YOUR_APP_ID',
-    messagingSenderId: 'YOUR_MESSAGING_SENDER_ID',
-    projectId: 'YOUR_PROJECT_ID',
-    storageBucket: 'YOUR_STORAGE_BUCKET',
+    apiKey: 'AIzaSyACTUsVfGgxSlktqahxkq309_2uY25p4mM',
+    appId: '1:336461682530:web:803d00c0e90a7d1031fe3b',
+    messagingSenderId: '336461682530',
+    projectId: 'amra-1f6a9',
+    authDomain: 'amra-1f6a9.firebaseapp.com',
+    storageBucket: 'amra-1f6a9.firebasestorage.app',
+    measurementId: 'G-QFCNCPS4P6',
   );
+
 }
