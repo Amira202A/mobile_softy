@@ -179,7 +179,8 @@ class _SignUpScreenState extends ConsumerState<SignUpScreen> {
                     if (value == null || value.isEmpty) {
                       return 'Please enter your email';
                     }
-                    if (!RegExp(r'^[\w-\.]+@([\w-]+\.)+[\w-]{2,4}$').hasMatch(value)) {
+                    if (!RegExp(r'^[\w-\.]+@([\w-]+\.)+[\w-]{2,4}$')
+                        .hasMatch(value)) {
                       return 'Please enter a valid email';
                     }
                     return null;
@@ -237,8 +238,8 @@ class _SignUpScreenState extends ConsumerState<SignUpScreen> {
                       child: Text(
                         'or',
                         style: Theme.of(context).textTheme.bodyMedium?.copyWith(
-                          color: Colors.grey[600],
-                        ),
+                              color: Colors.grey[600],
+                            ),
                       ),
                     ),
                     Expanded(child: Divider(color: Colors.grey[300])),
@@ -261,17 +262,20 @@ class _SignUpScreenState extends ConsumerState<SignUpScreen> {
                             'https://www.gstatic.com/firebasejs/ui/2.0.0/images/auth/google.svg',
                             width: 24,
                             height: 24,
-                            errorBuilder: (context, error, stackTrace) => const Icon(
+                            errorBuilder: (context, error, stackTrace) =>
+                                const Icon(
                               Icons.g_mobiledata,
                               size: 24,
                               color: Colors.red,
                             ),
                           ),
                     label: Text(
-                      _isGoogleLoading ? 'Signing up...' : 'Sign up with Google',
+                      _isGoogleLoading
+                          ? 'Signing up...'
+                          : 'Sign up with Google',
                       style: Theme.of(context).textTheme.bodyLarge?.copyWith(
-                        fontWeight: FontWeight.w500,
-                      ),
+                            fontWeight: FontWeight.w500,
+                          ),
                     ),
                     style: OutlinedButton.styleFrom(
                       side: BorderSide(color: Colors.grey[300]!),

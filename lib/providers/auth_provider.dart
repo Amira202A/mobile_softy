@@ -103,13 +103,14 @@ class AuthService {
   Future<UserCredential> signInWithGoogle() async {
     // Trigger the Google Sign-In flow
     final GoogleSignInAccount? googleUser = await _googleSignIn.signIn();
-    
+
     if (googleUser == null) {
       throw Exception('Google sign-in was cancelled');
     }
 
     // Obtain the auth details from the request
-    final GoogleSignInAuthentication googleAuth = await googleUser.authentication;
+    final GoogleSignInAuthentication googleAuth =
+        await googleUser.authentication;
 
     // Create a new credential
     final credential = GoogleAuthProvider.credential(
@@ -122,7 +123,8 @@ class AuthService {
 
     // Create or update user profile for new users
     if (userCredential.user != null) {
-      final existingProfile = await _userRepo.getUserProfile(userCredential.user!.uid);
+      final existingProfile =
+          await _userRepo.getUserProfile(userCredential.user!.uid);
       if (existingProfile == null) {
         // New user - create profile with student role
         await _userRepo.createUserProfile(
