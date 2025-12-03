@@ -1,0 +1,9 @@
+export 'auth_provider.dart';
+export 'course_provider.dart';
+export 'module_provider.dart';
+export 'payment_provider.dart';
+export 'progress_provider.dart';
+export 'quiz_provider.dart';
+export 'promotion_provider.dart';
+export 'review_provider.dart';
+export 'theme_provider.dart';
