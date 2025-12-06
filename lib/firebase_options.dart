@@ -35,32 +35,32 @@ class DefaultFirebaseOptions {
   // TODO: Replace with your actual Firebase configuration
 
   static const FirebaseOptions web = FirebaseOptions(
-    apiKey: 'AIzaSyACTUsVfGgxSlktqahxkq309_2uY25p4mM',
-    appId: '1:336461682530:web:d129ef688fef432c31fe3b',
-    messagingSenderId: '336461682530',
-    projectId: 'amra-1f6a9',
-    authDomain: 'amra-1f6a9.firebaseapp.com',
-    storageBucket: 'amra-1f6a9.firebasestorage.app',
-    measurementId: 'G-QMC9MR9QP1',
+    apiKey: 'AIzaSyCKoGftTrpF84iA8DsLCmNvU5R4ruoDzaM',
+    appId: '1:442050343494:web:88468943c588a025b09047',
+    messagingSenderId: '442050343494',
+    projectId: 'softyeducation-766b8',
+    authDomain: 'softyeducation-766b8.firebaseapp.com',
+    storageBucket: 'softyeducation-766b8.firebasestorage.app',
+    measurementId: 'G-8VEXW1S4DE',
   );
 
   // Run: flutterfire configure
 
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyBmJcA6wneVth2AZpFg18YJ7-SzmJR6eM8',
-    appId: '1:336461682530:android:0f08f54b17e7c12a31fe3b',
-    messagingSenderId: '336461682530',
-    projectId: 'amra-1f6a9',
-    storageBucket: 'amra-1f6a9.firebasestorage.app',
+    apiKey: 'AIzaSyBMBsB98QmXu42yXEBkqI3Pfw80Ca3Oegs',
+    appId: '1:442050343494:android:8728c19b9f4f6c3fb09047',
+    messagingSenderId: '442050343494',
+    projectId: 'softyeducation-766b8',
+    storageBucket: 'softyeducation-766b8.firebasestorage.app',
   );
 
   static const FirebaseOptions ios = FirebaseOptions(
-    apiKey: 'AIzaSyB1lWh8rD0nnRDz1xvXN94a8zZ_dGPLj8g',
-    appId: '1:336461682530:ios:c6d9fb732459f33a31fe3b',
-    messagingSenderId: '336461682530',
-    projectId: 'amra-1f6a9',
-    storageBucket: 'amra-1f6a9.firebasestorage.app',
-    iosClientId: '336461682530-ni7b777ik8gk1b0le2h2vvbea0gl3v7p.apps.googleusercontent.com',
+    apiKey: 'AIzaSyAbLT0_j651IxOpWDZDk_QgzGw-P3ZD540',
+    appId: '1:442050343494:ios:a4a9d121974158ebb09047',
+    messagingSenderId: '442050343494',
+    projectId: 'softyeducation-766b8',
+    storageBucket: 'softyeducation-766b8.firebasestorage.app',
+    iosClientId: '442050343494-6bnaedgrr9pgmtavntofvdkfj1i91kg8.apps.googleusercontent.com',
     iosBundleId: 'com.example.mindspark',
   );
 
